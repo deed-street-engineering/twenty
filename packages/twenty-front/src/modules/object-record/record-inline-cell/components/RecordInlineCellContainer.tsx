@@ -62,12 +62,15 @@ const StyledLabelContainer = styled.div<{ width?: number }>`
 
 const StyledInlineCellBaseContainer = styled.div<{ readonly: boolean }>`
   box-sizing: border-box;
-  width: 100%;
+  width: 30%;
   display: flex;
+  flex-direction: column;
   height: fit-content;
   gap: ${({ theme }) => theme.spacing(1)};
   user-select: none;
   align-items: center;
+  padding-bottom: 6px;
+  border-bottom: ${({ theme }) => `solid 1px ${theme.accent.primary}`};
   cursor: ${({ readonly }) => (readonly ? 'default' : 'pointer')};
 `;
 
@@ -122,7 +125,7 @@ export const RecordInlineCellContainer = () => {
             </StyledIconContainer>
           )}
           {showLabel && label && (
-            <StyledLabelContainer width={labelWidth}>
+            <StyledLabelContainer width={120}>
               <OverflowingTextWithTooltip text={label} displayedMaxRows={1} />
             </StyledLabelContainer>
           )}
