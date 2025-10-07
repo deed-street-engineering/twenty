@@ -20,7 +20,7 @@ const StyledOuterContainer = styled.div<{ isMobile: boolean }>`
 const StyledInnerContainer = styled.div<{ isMobile: boolean }>`
   display: flex;
   flex-direction: column;
-  width: ${({ isMobile }) => (isMobile ? `100%` : '348px')};
+  width: ${({ isMobile }) => (isMobile ? `100%` : '800px')};
 `;
 
 const StyledIntermediateContainer = styled.div`

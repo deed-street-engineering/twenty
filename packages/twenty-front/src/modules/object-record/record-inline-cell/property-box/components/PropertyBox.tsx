@@ -9,7 +9,8 @@ const StyledPropertyBoxContainer = styled.div`
   align-self: stretch;
   border-radius: ${({ theme }) => theme.border.radius.sm};
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  flex-wrap: wrap;
   gap: ${({ theme }) => theme.spacing(2)};
   padding-top: ${({ theme }) => theme.spacing(3)};
   padding-bottom: ${({ theme }) => theme.spacing(3)};
